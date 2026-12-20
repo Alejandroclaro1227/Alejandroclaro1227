@@ -35,7 +35,7 @@ He participado en el desarrollo de plataformas web y sistemas de gestión, traba
 ### Bases de datos & ORM
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,supabase,prisma&perline=6" alt="Databases and ORM" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,prisma&perline=5" alt="Databases and ORM" />
 </p>
 
 ### Frontend
@@ -47,7 +47,7 @@ He participado en el desarrollo de plataformas web y sistemas de gestión, traba
 ### Cloud, herramientas & entorno
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,postman&perline=7" alt="Tools and infrastructure" />
+  <img src="https://skillicons.dev/icons?i=aws,git,github,linux,vscode,postman&perline=6" alt="Tools and infrastructure" />
 </p>
 
 ## 🧭 Áreas de trabajo
